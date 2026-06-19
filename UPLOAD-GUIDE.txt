@@ -1,0 +1,28 @@
+UPLOAD GUIDE - Wedding Shedding
+
+GitHub repository me root par ye upload karo:
+
+index.html
+style.css
+script.js
+assets  (poora folder)
+
+Folder structure exactly aisa hona chahiye:
+
+index.html
+style.css
+script.js
+assets/logo.png
+assets/hero.jpg
+assets/photo-01.jpg
+assets/photo-02.jpg
+assets/photo-03.jpg
+
+Agar website black image dikha rahi hai to assets folder upload nahi hua ya file name change ho gaya.
+File names lowercase rakho.
+
+Updated:
+- Heading: Where Emotions Meet Cinema
+- Couple: Sonu × Anubha
+- Call & WhatsApp: +91 75035 50936
+- Booking form: Name, Mobile, Location, Event From, Event To
